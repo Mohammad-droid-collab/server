@@ -1,0 +1,2 @@
+# server
+have fun
